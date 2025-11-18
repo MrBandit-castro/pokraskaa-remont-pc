@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Покраска и Ремонт твоего ПК</string>
+    <string name="btn_create">Создать заявку</string>
+    <string name="btn_stats">Статистика</string>
+    <string name="main_title">Замена корпусов</string>
+    <string name="clock_placeholder">время</string>
+    <string name="text">Заявки на ремонт ПК</string>
+    <string name="icon_filter">фильтр</string>
+</resources>
